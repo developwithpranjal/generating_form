@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+#container {
+  display: flex;
+
+  gap: 50px;
+}
+.left_bar {
+  background: linear-gradient(135deg, rgb(2, 2, 218), rgb(241, 93, 2));
+  height: 100vh;
+  width: 250px;
+  text-align: center;
+  color: white;
+}
+h1,
+h2 {
+  margin: 0.5rem 0;
+  font-size: 35px;
+}
+
+ul {
+  padding-top: 50px;
+}
+ul li {
+  margin-top: 2rem;
+}
+ul li a {
+  list-style: none;
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  font-weight: 600;
+
+  display: flex;
+  justify-content: center;
+}
+.right_bar {
+  text-align: center;
+  margin: 0.3rem auto;
+}
+.genders {
+  padding-top: 20px;
+  font-size: 20px;
+}
+.input {
+  padding-top: 20px;
+  font-size: 20px;
+}
+.email {
+  padding-top: 20px;
+  font-size: 20px;
+}
+.number {
+  padding-top: 20px;
+  font-size: 20px;
+}
+.DOB {
+  padding-top: 20px;
+  font-size: 20px;
+}
+.age {
+  padding-top: 20px;
+  font-size: 20px;
+}
+button {
+  padding: 0.5rem 1rem;
+  font-size: 18px;
+  background-color: rgb(2, 2, 87);
+  color: white;
+  border-radius: 20px;
+  border-style: none;
+}
+.submitbtn {
+  margin: 20px;
+}
+form {
+margin-top: 40px;
+  background-color: rgb(210, 207, 207);
+  padding: 20px;
+  display: flex;
+  display: none;
+  border-radius: 20px;
+  
+}
